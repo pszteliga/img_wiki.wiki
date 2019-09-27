@@ -1,4 +1,4 @@
-[Version lower than 3.2.7.X](https://github.com/pszteliga/img_wiki/wiki/Nearline-Archiving-Configuration/#old_version)
+[Version lower than 3.2.7.X](#softmedia-lower-than-3.2.7.x)
 
 # Enabling Nearline Archiving requires changes in NearlineArchivingJob, NASStorage and documents workspace.
 
@@ -19,7 +19,7 @@ If there is still something wrong then TASK should be send to SLAVA as he is res
 When imgarch! is up and running we may start to configure NearlineArchiving.
 _______________________________________________________________________________________________________________________________________________________________________________________________
 
-# [SoftMedia lower than 3.2.7.X](#old_version)
+# SoftMedia lower than 3.2.7.X
 
 ## Setting NASStorage​ instead of NearlineDB for workspace 'documents' ​
 Documents processed by Nearline Archinvig will be stored by NearlineArchivingJob on the filesystem not in DB and when needed they will be using NASStorage to get content.
