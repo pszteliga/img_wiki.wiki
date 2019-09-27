@@ -1,4 +1,4 @@
-[Version lower than 3.2.7.X](#softmedia-lower-than-3.2.7.x)
+[Version lower than 3.2.7.X](#softmedia-lower-than-327x)
 
 # Enabling Nearline Archiving requires changes in NearlineArchivingJob, NASStorage and documents workspace.
 
