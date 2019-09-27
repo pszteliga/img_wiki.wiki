@@ -1,4 +1,4 @@
-                                                SoftMedia Wiki library
+                                                # SoftMedia Wiki library
 
-Nearline Archiving​​
-SCCSCREEN​
+1. Nearline configuration
+2. SCCSCREEN
