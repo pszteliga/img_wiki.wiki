@@ -1,4 +1,4 @@
-Enabling Nearline Archiving requires changes in NearlineArchivingJob, NASStorage and documents workspace.
+# Enabling Nearline Archiving requires changes in NearlineArchivingJob, NASStorage and documents workspace.
 
 Please change the default schedule for nearline archiving.  All new installations (THPG, ATLAN, WMC..)  should be setup with the archive job running off-peek hours 8pm-4am. Existing clients we will evaluate and change on case by case basis.​​
 ​
@@ -17,10 +17,11 @@ If there is still something wrong then TASK should be send to SLAVA as he is res
 When imgarch! is up and running we may start to configure NearlineArchiving.
 _______________________________________________________________________________________________________________________________________________________________________________________________
 
-SoftMedia lower than 3.2.7.X​​​
-Setting NASStorage​ instead of NearlineDB for workspace 'documents' ​
+#  SoftMedia lower than 3.2.7.X​​​
+
+## Setting NASStorage​ instead of NearlineDB for workspace 'documents' ​
 Documents processed by Nearline Archinvig will be stored by NearlineArchivingJob on the filesystem not in DB and when needed they will be using NASStorage to get content.
-Configuring NASStorage. ​​
+## Configuring NASStorage. ​​
 NASStorage needs to be activated if it's not and Silo Parameters needs to be set:
 Protocol=ssh://
 UserName=$NAS_USER
@@ -96,7 +97,7 @@ ahsapp1:/UT2/db/IMGARCH> find . -name *mrg
 
 ​_______________________________________________________________________________________________________________________________________________________________________________________________​​​
 ​​​​
-SoftMedia 3.2.7.X​​​ and higher​​
+# SoftMedia 3.2.7.X​​​ and higher​​
 ​
 Configuring NASStorage. ​​
 NASStorage needs to be activated if it's not and Silo Parameters needs to be set:
