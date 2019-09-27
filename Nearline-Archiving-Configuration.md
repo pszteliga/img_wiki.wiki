@@ -1,4 +1,4 @@
-[Version lower than 3.2.7.X](https://github.com/pszteliga/img_wiki/wiki/Nearline-Archiving-Configuration/_edit#old_version)
+[Version lower than 3.2.7.X](https://github.com/pszteliga/img_wiki/wiki/Nearline-Archiving-Configuration/#old_version)
 
 # Enabling Nearline Archiving requires changes in NearlineArchivingJob, NASStorage and documents workspace.
 
