@@ -1,5 +1,5 @@
 # SoftMedia wiki
 
 
-1. Nearline configuration
-2. SCCSCREEN
+1. [Nearline configuration](Nearline-Archiving-Configuration)
+2. [SCCSCREEN](SCCSCREEN)
