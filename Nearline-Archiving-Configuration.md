@@ -97,7 +97,7 @@ ahsapp1:/UT2/db/IMGARCH> find . -name *mrg
 
  _______________________________________________________________________________________________________________________________________________________________________________________________ 
  
-# SoftMedia 3.2.7.X  and higher 
+# SoftMedia 3.2.7.X and higher 
 
 ## Configuring NASStorage.
 NASStorage needs to be activated if it's not and Silo Parameters needs to be set:
